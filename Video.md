@@ -7,3 +7,5 @@
 [![Video Card for Arduino and DIY Computers #2: PCB and Arduino Library](http://img.youtube.com/vi/GUQpiGspY08/0.jpg)](http://www.youtube.com/watch?v=GUQpiGspY08)
 
 ## Youtube Channels
+
+[Doctor Volt](https://www.youtube.com/@DoctorVolt)
