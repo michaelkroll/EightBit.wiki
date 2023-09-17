@@ -1,5 +1,9 @@
 ## Links
 
+[CHECKMATE: 4-zu-3-Monitor mit Scart und VGA für Retro-Games](https://www.golem.de/news/checkmate-4-zu-3-monitor-mit-scart-und-vga-fuer-retro-games-2212-170469.html) Last checked Sept. 17th, 2023
+
+## Youtube Videos
+
 [Video Card for Arduino and DIY Computers #1: TMS9918 and Arduino on a Breadboard](https://www.youtube.com/watch?v=smgGB_CsXns)
 [![Video Card for Arduino and DIY Computers #1: TMS9918 and Arduino on a Breadboard](http://img.youtube.com/vi/smgGB_CsXns/0.jpg)](http://www.youtube.com/watch?v=smgGB_CsXns)
 
