@@ -6,6 +6,8 @@
 
 [TMS9918 Guide](http://www.madrigaldesign.it/creativemu/files/tms9918_guide.pdf) Last checked Sept. 21st, 2023
 
+[Apple I Graphics Card](https://p-l4b.github.io/graphic/)
+
 ## Youtube Videos
 
 [Video Card for Arduino and DIY Computers #1: TMS9918 and Arduino on a Breadboard](https://www.youtube.com/watch?v=smgGB_CsXns)
