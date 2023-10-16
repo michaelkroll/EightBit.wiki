@@ -10,6 +10,6 @@
 
 [Using an AY-3-8910 programmable sound generator with an Arduino](https://www.youtube.com/watch?v=srmNbi9yQNU)
 
-[![Using an AY-3-8910 programmable sound generator with an Arduino](https://www.youtube.com/vi/srmNbi9yQNU/0.jpg)](https://www.youtube.com/watch?v=srmNbi9yQNU)
+[![Using an AY-3-8910 programmable sound generator with an Arduino](https://img.youtube.com/vi/srmNbi9yQNU/0.jpg)](https://www.youtube.com/watch?v=srmNbi9yQNU)
 
 ## YouTube Channels
